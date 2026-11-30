@@ -1,0 +1,85 @@
+{
+  "selection": "first three different probe identities per pair class in fixed validation pair order; no score-based filtering",
+  "expected_identity_is_not_supplied_to_model": true,
+  "prediction_not_guaranteed_correct": true,
+  "cases": [
+    {
+      "files": [
+        "examples/同人01_参考.jpg",
+        "examples/同人01_待验证.jpg"
+      ],
+      "same_person_truth": true,
+      "split": "validation",
+      "synthetic_rate_percent": 50,
+      "original_ids": [
+        "38d10160cb74cc14a29a729494a89cc2d78da9468661a6518b7a312b625f6c95",
+        "c017071202af42e0c2087da9632d813636de646dac94e00266a068ab48d33915"
+      ]
+    },
+    {
+      "files": [
+        "examples/同人02_参考.jpg",
+        "examples/同人02_待验证.jpg"
+      ],
+      "same_person_truth": true,
+      "split": "validation",
+      "synthetic_rate_percent": 50,
+      "original_ids": [
+        "65bbac1c21417755e5dcfb6030a626be2bc3bc7a761c77a56a553b46e2fceba4",
+        "986f4841d455229931e600820355b809b034f34229e62c98a2692c098d45fb87"
+      ]
+    },
+    {
+      "files": [
+        "examples/同人03_参考.jpg",
+        "examples/同人03_待验证.jpg"
+      ],
+      "same_person_truth": true,
+      "split": "validation",
+      "synthetic_rate_percent": 50,
+      "original_ids": [
+        "81b4aae690f5e74935bf8966c4048948243a0303d0e2ac993cfa2f44afb16f65",
+        "2f7b64d0557e7ed3c482075182f18b54dcef8965f086302477ceb4d66e6bcfeb"
+      ]
+    },
+    {
+      "files": [
+        "examples/异人01_参考.jpg",
+        "examples/异人01_待验证.jpg"
+      ],
+      "same_person_truth": false,
+      "split": "validation",
+      "synthetic_rate_percent": 50,
+      "original_ids": [
+        "38d10160cb74cc14a29a729494a89cc2d78da9468661a6518b7a312b625f6c95",
+        "65bbac1c21417755e5dcfb6030a626be2bc3bc7a761c77a56a553b46e2fceba4"
+      ]
+    },
+    {
+      "files": [
+        "examples/异人02_参考.jpg",
+        "examples/异人02_待验证.jpg"
+      ],
+      "same_person_truth": false,
+      "split": "validation",
+      "synthetic_rate_percent": 50,
+      "original_ids": [
+        "38d10160cb74cc14a29a729494a89cc2d78da9468661a6518b7a312b625f6c95",
+        "81b4aae690f5e74935bf8966c4048948243a0303d0e2ac993cfa2f44afb16f65"
+      ]
+    },
+    {
+      "files": [
+        "examples/异人03_参考.jpg",
+        "examples/异人03_待验证.jpg"
+      ],
+      "same_person_truth": false,
+      "split": "validation",
+      "synthetic_rate_percent": 50,
+      "original_ids": [
+        "38d10160cb74cc14a29a729494a89cc2d78da9468661a6518b7a312b625f6c95",
+        "981747f355079b58fdf3ae45da13b2e754f61c115a0e9549e6a8c49370eb1c5a"
+      ]
+    }
+  ]
+}
