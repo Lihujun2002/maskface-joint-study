@@ -1,0 +1,11 @@
+# 先按照 GPU 型号、驱动和操作系统安装匹配的 torch / torchvision。
+# 正式训练最低接口要求 torch>=2.2、torchvision>=0.17；二者必须使用官方兼容组合。
+# 此文件不安装或更换 torch，避免把 CUDA 环境替换为原项目 CPU 版本。
+numpy==1.26.4
+Pillow==10.2.0
+PyYAML==6.0.2
+scikit-learn==1.5.2
+matplotlib==3.9.2
+python-docx==1.2.0
+# GPU 训练不需要 facenet-pytorch 或 gradio。
+# MTCNN 预处理可在原有 .venv 中运行，然后复制 prepared 数据到 GPU 机器。

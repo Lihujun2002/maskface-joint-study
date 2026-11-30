@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maskface-study"
+version = "0.1.0"
+description = "Reproducible CPU-friendly masked face verification study"
+requires-python = ">=3.10,<3.13"
+
+[tool.setuptools.packages.find]
+include = ["maskface*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

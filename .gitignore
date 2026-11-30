@@ -1,0 +1,28 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.venv/
+venv/
+env/
+
+# ---- IDE / caches ----
+.idea/
+.vscode/
+.cache/
+*.log
+
+# ---- Large binary artifacts (not tracked in git) ----
+# Model weights and feature caches are archived separately, see README.
+*.pt
+*.pth
+*.npz
+*.npy
+*.h5
+*.ckpt
+
+# ---- OS clutter ----
+.DS_Store
+Thumbs.db
+desktop.ini

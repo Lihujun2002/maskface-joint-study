@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+facenet-pytorch==2.6.0
+numpy==1.26.4
+Pillow==10.2.0
+scipy==1.13.1
+scikit-learn==1.5.2
+matplotlib==3.9.2
+PyYAML==6.0.2
+gradio==5.49.1
+pytest==8.3.5
