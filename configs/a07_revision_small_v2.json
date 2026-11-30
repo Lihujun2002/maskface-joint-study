@@ -1,0 +1,85 @@
+{
+  "status": "development_scale_update_before_new_test_scores",
+  "reason": "User explicitly requested a smaller training scale on 2026-11-28; original scientific requirements remain",
+  "parent_plan": "configs/a07_revision_plan.json",
+  "backbone": "standard torchvision ResNet18",
+  "attention": "one standard CBAM after layer4",
+  "identity_loss": "ArcFace",
+  "input_size": 112,
+  "data": {
+    "version": "small_v3_after_raw_face_geometry_correction",
+    "minimum_aligned_source_pixel_fraction": 0.5,
+    "selection_seed": 20261128,
+    "lfw_training_identity_cap": 256,
+    "lfw_images_per_identity_cap": 8,
+    "rmfrd_training_identity_cap": 96,
+    "rmfrd_images_per_identity_per_attribute_cap": 4,
+    "epoch_samples": 1536,
+    "domain_probabilities": {
+      "synthetic": 0.7,
+      "real_masked": 0.2,
+      "clean": 0.1
+    },
+    "evaluation_sets": "LFW unchanged; RMFRD identities retained subject to documented uniform detector correction; no score-threshold filtering",
+    "input_cache": "uint8 input, exact clean target and region; no frozen identity-feature replacement",
+    "prior_training_selection": "data/a07_revision_small_v2/train.json",
+    "minimum_original_face_side": 32,
+    "minimum_original_intereye_distance": 8,
+    "reusable_input_parent": {
+      "folder": "data/a07_revision_small_v2",
+      "run_specification": "artifacts/a07_revision_v1/small_development/mixed_B_s42_v1/specification.json",
+      "config": "configs/a07_revision_small.json"
+    }
+  },
+  "training": {
+    "reuse_common_identity_pretraining": "one fixed shared checkpoint from completed 8-epoch LFW identity preparation; full pretraining identity scope disclosed",
+    "common_restorer_pretraining_epochs": 4,
+    "comparison_epochs_initial": 12,
+    "validation_every_epochs": 2,
+    "effective_batch_size": 32,
+    "microbatch_size": 8,
+    "compare_same_data_and_budget": true,
+    "extend_if_baseline_not_converged": "only in development, with the same extension for all compared variants and before test freeze"
+  },
+  "formal_design": {
+    "variants": [
+      "B",
+      "A",
+      "AT",
+      "AR",
+      "ART"
+    ],
+    "common_seeds": [
+      42,
+      3407,
+      2026
+    ],
+    "additional_seeds": [
+      7,
+      123,
+      999,
+      2027,
+      2028
+    ],
+    "additional_seed_variants": [
+      "B",
+      "A",
+      "ART"
+    ],
+    "comparison_runs": 30,
+    "common_preparation_jobs": 2,
+    "interpretation": "seed variability conditional on fixed shared identity and restorer initialization; not variability of the entire pretraining pipeline",
+    "statistical_tests": "preserve the parent plan's three confirmatory paired Wilcoxon comparisons and Holm correction"
+  },
+  "requirements_preserved": [
+    "recognition primary, restoration and mask attribute auxiliary",
+    "bbox area in original image coordinates",
+    "0% reference and 10%-80% in 10-point steps",
+    "at least 3 seeds and 3 module ablations",
+    "real and synthetic mixture with synthetic construction fraction >=60%",
+    "identity TAR improvement >=6 percentage points remains the target",
+    "attribute accuracy >=95% and demonstrated primary-task or convergence benefit",
+    "no final test scoring before freezing"
+  ],
+  "development_correction": "Original face geometry correction follows first validation development; previous artifacts preserved; no final test scores accessed"
+}

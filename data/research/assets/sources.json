@@ -1,0 +1,35 @@
+{
+  "masktheface_revision": "caf4d6ca2328f6f97c5f1947db4f03b3197fb62a",
+  "templates": {
+    "cloth": {
+      "url": "https://raw.githubusercontent.com/aqeelanwar/MaskTheFace/caf4d6ca2328f6f97c5f1947db4f03b3197fb62a/masks/templates/cloth.png",
+      "sha256": "501c4f520a60cdaee1e6893614ecd5097a66ca2d3ee11cbc8f1c25899c6e10ab"
+    },
+    "surgical": {
+      "url": "https://raw.githubusercontent.com/aqeelanwar/MaskTheFace/caf4d6ca2328f6f97c5f1947db4f03b3197fb62a/masks/templates/surgical.png",
+      "sha256": "8ecd5a77ed423fe98afcfab244ad85e948455e04c21254ef90355510b0b475e4"
+    },
+    "N95": {
+      "url": "https://raw.githubusercontent.com/aqeelanwar/MaskTheFace/caf4d6ca2328f6f97c5f1947db4f03b3197fb62a/masks/templates/N95.png",
+      "sha256": "22344eed44d017c72cbd39eb6007e704e4a758d6b493244cb4109eb8e0b5115a"
+    },
+    "KN95": {
+      "url": "https://raw.githubusercontent.com/aqeelanwar/MaskTheFace/caf4d6ca2328f6f97c5f1947db4f03b3197fb62a/masks/templates/KN95.png",
+      "sha256": "bd10e4783e0c8687197338ebaf260a92a260d573195a99fd24328d07df26655f"
+    }
+  },
+  "license": {
+    "source": "https://raw.githubusercontent.com/aqeelanwar/MaskTheFace/caf4d6ca2328f6f97c5f1947db4f03b3197fb62a/LICENSE",
+    "spdx": "MIT"
+  },
+  "lfw_pairs": {
+    "url": "https://ndownloader.figshare.com/files/5976006",
+    "sha256": "ea42330c62c92989f9d7c03237ed5d591365e89b3e649747777b70e692dc1592"
+  },
+  "initial_weights": {
+    "url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+    "sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "training_source": "ImageNet-1K; not VGGFace2/MS1M/CASIA face-ID weights"
+  },
+  "generator": "Self-implemented crop-space alpha overlay using upstream PNG templates; not the full MaskTheFace algorithm."
+}

@@ -1,0 +1,35 @@
+{
+  "status": "validation_only_bounded_candidate_before_new_test_access",
+  "reason": "Training identities are fitted but unseen-identity verification remains weak; only 154 clean inputs per epoch previously covered 352 identities. Pair each synthetic training sample with its existing clean original, under the same ArcFace objective in every arm.",
+  "architecture_unchanged": ["standard ResNet18", "112x112", "ArcFace weight 1", "one standard CBAM after layer4", "regional shared-feature attribute head", "pixel restoration before identity encoding"],
+  "identity_initial_selection": "Use the completed common clean refinement only if its validation-selected checkpoint improves the previous common initializer; otherwise retain the previous initializer. One choice shared by all five arms.",
+  "clean_refinement": "artifacts/a07_revision_v1/development/r18_clean_refinement_s42_v2",
+  "previous_identity_initial": "artifacts/a07_revision_v1/development/r18_synthetic_warmup_s42/best.pt",
+  "restoration_initial": "artifacts/a07_revision_v1/small_development/common_restorer_v3/best.pt",
+  "input_views": {
+    "existing_cached_inputs_per_epoch": 1536,
+    "additional_clean_counterparts_per_epoch": 1382,
+    "synthetic_same_original_clean_counterparts": 1075,
+    "real_same_identity_different_photo_clean_counterparts": 307,
+    "effective_examples_per_epoch": 2918,
+    "new_training_identities": 0,
+    "real_images_have_no_paired_pixel_ground_truth": true,
+    "construction_fraction": "Count distinct generated synthetic views against the same original-image inventory; repeated clean counterparts do not add independent source images."
+  },
+  "comparison": {
+    "seed": 42,
+    "epochs": 12,
+    "threads": 4,
+    "backbone_lr": 0.0001,
+    "head_lr": 0.001,
+    "final_lr_ratio": 0.1,
+    "attribute_weight": 0.1,
+    "pixel_weight": 0.2,
+    "region_weight": 0.1,
+    "structural_weight": 0.05,
+    "identity_weight": 0.1,
+    "restorer_lr": 0.00001
+  },
+  "selection": "Maximum eight-level validation TAR, lower EER for ties, including epoch zero. Auxiliary metrics remain separately visible.",
+  "formal_plan_unchanged": "B/A/AT/AR/ART x seeds 42,3407,2026 = 15 comparison runs. Nine occlusion levels are evaluation conditions."
+}

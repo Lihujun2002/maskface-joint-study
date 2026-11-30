@@ -1,0 +1,43 @@
+experiment: resnet50_arcface_cbam_v1
+backbone: resnet50
+initialization: imagenet1k_v2
+image_size: 112
+embedding_dim: 512
+attention_stages: [3, 4]
+variants: [baseline, ca, sa, cbam]
+seeds: [42, 3407, 2026]
+split_seed: 42
+augmentation_seed: 2026
+validation_identity_fraction: 0.10
+mask_rates: [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80]
+mask_style_weights: {cloth: 4, surgical: 4, N95: 1, KN95: 1}
+clean_probability: 0.50
+normalization_mean: [0.485, 0.456, 0.406]
+normalization_std: [0.229, 0.224, 0.225]
+train:
+  epochs: 20
+  batch_size: 64
+  workers: 4
+  learning_rate: 0.01
+  momentum: 0.9
+  weight_decay: 0.0005
+  warmup_epochs: 1
+  arcface_scale: 64.0
+  arcface_margin: 0.50
+  amp: true
+evaluation:
+  batch_size: 128
+  validation_max_images: 5000
+  validation_positive_pairs: 3000
+  validation_negative_pairs: 30000
+  extended_test_negative_pairs: 30000
+  far_target: 0.001
+  low_far_min_negative_pairs: 10000
+paths:
+  training_root: data/raw/casia_webface
+  lfw_root: data/raw/lfw_funneled
+  identity_map: data/research/identity_map.csv
+  assets: data/research/assets
+  prepared: data/research/prepared
+  initial_weights: models/resnet50-11ad3fa6.pth
+  output: artifacts/cbam_research

@@ -1,0 +1,62 @@
+{
+  "version": "original_face_geometry_v2",
+  "reason": "Inspection of fixed validation identity pairs revealed local-eye false detections; uniform original-size limits and full aligned masked-image review were performed before further comparisons.",
+  "development_scores_already_seen": true,
+  "test_scores_seen": false,
+  "minimum_original_bbox_side": 32,
+  "minimum_original_intereye_distance": 8,
+  "aligned_masked_images_reviewed": 483,
+  "review_pages": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "review_index_sha256": "9878c032b5f68969e1ab25a3d19a64f17d331d0f5e40d440541d9e0a82d4b07e",
+  "manual_detection_exclusions": [
+    {
+      "original_id": "072b5e5b93c96d073508e2f0a713d5b31f6026e7626372642cda32a8b7b82400",
+      "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\huangbo\\0_0_0.jpg",
+      "person": "rmfrd:huangbo",
+      "split": "test",
+      "review_index": 73,
+      "reason": "Detector box/landmarks localize one eye, spectacles or a side patch instead of the complete face; verified against raw source and landmark overlay."
+    },
+    {
+      "original_id": "ea84708057afb327099eab2e179be10d3bd7c11c347476ce2a0971f63c90b6b7",
+      "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\huanghaibo\\0_0_1.jpg",
+      "person": "rmfrd:huanghaibo",
+      "split": "train",
+      "review_index": 74,
+      "reason": "Detector box/landmarks localize one eye, spectacles or a side patch instead of the complete face; verified against raw source and landmark overlay."
+    },
+    {
+      "original_id": "9fed72ab1f09c521bcdaf46ab57445aa6e61939389565584f6494f82cb167fc1",
+      "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\qiaoxin\\1_0_16.jpg",
+      "person": "rmfrd:qiaoxin",
+      "split": "train",
+      "review_index": 205,
+      "reason": "Detector box/landmarks localize one eye, spectacles or a side patch instead of the complete face; verified against raw source and landmark overlay."
+    },
+    {
+      "original_id": "4dfc4725eddea3c8830c93c44e9b984ee29a09e8fd14fa966b019df420bd21e5",
+      "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\wangbaoqiang\\0_0_2.jpg",
+      "person": "rmfrd:wangbaoqiang",
+      "split": "train",
+      "review_index": 264,
+      "reason": "Detector box/landmarks localize one eye, spectacles or a side patch instead of the complete face; verified against raw source and landmark overlay."
+    },
+    {
+      "original_id": "a435f49aaab9cbc092ef880ada94fc82cee6a519d10ede4f288dad8422c6082b",
+      "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\wangyuan\\0_0_4.jpg",
+      "person": "rmfrd:wangyuan",
+      "split": "train",
+      "review_index": 283,
+      "reason": "Detector box/landmarks localize one eye, spectacles or a side patch instead of the complete face; verified against raw source and landmark overlay."
+    }
+  ]
+}

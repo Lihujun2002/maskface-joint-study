@@ -1,0 +1,23 @@
+{
+  "reason": "User requests immediate acceleration and no further development trials. Reuse completed identity and restoration preparations, freeze the auxiliary restorer, and finish all required comparisons at one smaller fixed budget.",
+  "variants": ["B", "A", "AT", "AR", "ART"],
+  "seeds": [42, 3407, 2026],
+  "epochs": 4,
+  "epoch_samples": 1024,
+  "validation_epochs": [0, 4],
+  "initial": "artifacts/a07_revision_v1/development/r18_clean_refinement_s42_v2/best.pt",
+  "restoration_initial": "artifacts/a07_revision_v1/small_development/common_restorer_v3/best.pt",
+  "restoration": "Already trained for 4+8 epochs; frozen in final identity comparison, predicted pixels remain on the identity input path. No oracle input and no reconstruction backpropagation during final comparison.",
+  "trainable": "ResNet18 layer3/layer4, pretrained embedding at the same low learning rate, standard CBAM where present, ArcFace head, shared-feature attribute head where present.",
+  "backbone_lr": 0.00001,
+  "head_lr": 0.001,
+  "attribute_weight": 0.1,
+  "batch_size": 32,
+  "microbatch": 8,
+  "threads": 4,
+  "final_lr_ratio": 0.1,
+  "selection": "Max eight-level validation TAR, EER tie-breaker; epoch zero eligible. Freeze after all 15 runs before independent test scoring.",
+  "no_more_hyperparameter_trials": true,
+  "targets_unchanged": ["identity TAR improvement >=6 percentage points", "attribute accuracy >=95%", "three module ablations", "three seeds", "0%-80% in 10% steps"],
+  "negative_results": "Report actual results and unmet goals; reduced runtime does not authorize changing labels, score thresholds on test data, or fabricating target attainment."
+}

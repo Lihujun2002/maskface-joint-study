@@ -1,0 +1,70 @@
+experiment: local_gradient_clipping_validation_pilot
+protocol: lfw_identity_holdout_local
+backbone: resnet50
+initialization: imagenet1k_v2
+image_size: 112
+embedding_dim: 512
+attention_stages:
+- 3
+- 4
+variants:
+- baseline
+- cbam
+seeds:
+- 42
+split_seed: 42
+augmentation_seed: 2026
+validation_identity_fraction: 0.15
+mask_rates:
+- 0.3
+- 0.5
+- 0.7
+mask_style_weights:
+  cloth: 4
+  surgical: 4
+  N95: 1
+  KN95: 1
+clean_probability: 0.5
+normalization_mean:
+- 0.485
+- 0.456
+- 0.406
+normalization_std:
+- 0.229
+- 0.224
+- 0.225
+cache_stage3: true
+train:
+  mode: frozen_backbone
+  epochs: 2
+  batch_size: 16
+  workers: 0
+  threads: 4
+  learning_rate: 0.01
+  momentum: 0.9
+  weight_decay: 0.0005
+  warmup_epochs: 1
+  arcface_scale: 64.0
+  arcface_margin: 0.5
+  amp: false
+  gradient_clip_norm: 1.0
+evaluation:
+  batch_size: 32
+  validation_max_images: 400
+  validation_positive_pairs: 500
+  validation_negative_pairs: 3000
+  local_test_positive_pairs: 500
+  local_test_negative_pairs: 500
+  extended_test_negative_pairs: 10000
+  far_target: 0.001
+  low_far_min_negative_pairs: 10000
+paths:
+  training_root: data/raw/lfw_funneled
+  lfw_root: data/raw/lfw_funneled
+  identity_map: data/research/identity_map.csv
+  source_manifest: data/prepared/manifest.jsonl
+  assets: data/research/assets
+  prepared: data/local_cbam/prepared
+  feature_cache: data/local_cbam/stage3_stable.npy
+  initial_weights: models/resnet50-11ad3fa6.pth
+  output: artifacts/cbam_local_stability_pilot

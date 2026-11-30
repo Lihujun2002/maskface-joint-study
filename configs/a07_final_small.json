@@ -1,0 +1,24 @@
+{
+  "status": "declared_before_formal_registration_or_new_test_scoring",
+  "reason": "The user accepts a smaller training scale on the current CPU. The course explicitly permits paired t tests and requires at least three training seeds. Use the three original proposal seeds for every model, without adding seeds after seeing p values.",
+  "variants": ["B", "A", "AT", "AR", "ART"],
+  "common_seeds": [42, 3407, 2026],
+  "additional_seeds": [],
+  "additional_seed_variants": [],
+  "comparison_runs": 15,
+  "convergence": {
+    "metric": "validation eight-level mean TAR",
+    "target": "control epoch-zero TAR plus 0.01 absolute (one percentage point)",
+    "gain_absolute": 0.01,
+    "comparisons": [["AT", "A"], ["ART", "AR"]],
+    "primary_auxiliary_comparison": ["ART", "AR"],
+    "interpretation": "First observed evaluation epoch reaching the same target; unreached runs are right-censored at the complete budget. Fewer epochs do not imply less wall-clock time. Consistent improvement requires all three treated runs to reach earlier than their paired controls."
+  },
+  "confirmatory_method": "paired_t_with_zero_variance_exact_fallback",
+  "confirmatory_correction": "Holm across the same three predeclared identity comparisons",
+  "sensitivity_analysis": "Also report exact two-sided signed-rank p values. With three nonzero pairs its smallest p is 0.25; it cannot independently confirm significance at 0.05.",
+  "limitation": "The paired t inference assumes approximately normal seed-level differences, which cannot be reliably checked with three seeds; report this explicitly. Do not claim guaranteed significance.",
+  "fixed_pretraining_scope": "All comparison seeds condition on the same shared identity and restorer preparation.",
+  "no_test_or_seed_variance_used_for_this_change": true,
+  "training_input_config_unchanged": "configs/a07_revision_small_v2.json"
+}

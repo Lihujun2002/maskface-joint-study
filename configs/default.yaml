@@ -1,0 +1,24 @@
+seed: 42
+threads: 4
+image_size: 160
+batch_size: 32
+mask_rates: [0.3, 0.5, 0.7]
+split_fractions: [0.70, 0.15, 0.15]
+image_limits: {train: 1200, val: 400, test: 400}
+max_images_per_identity: 10
+min_detection_probability: 0.90
+pairs_per_class: 500
+train:
+  epochs: 30
+  patience: 5
+  batch_size: 64
+  learning_rate: 0.001
+  hidden_dim: 128
+  mask_loss_weight: 0.1
+paths:
+  raw: data/raw/lfw_funneled
+  prepared: data/prepared
+  cache: data/features.npz
+  weights: models/20180402-114759-vggface2.pt
+  checkpoint: artifacts/adapter.pt
+  artifacts: artifacts

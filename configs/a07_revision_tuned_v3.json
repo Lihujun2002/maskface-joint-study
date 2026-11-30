@@ -1,0 +1,31 @@
+{
+  "status": "validation_development_before_any_new_test_scoring",
+  "reason": "Existing small-scale validation showed insufficient identity gain and attribute accuracy; the four-epoch recovery retained mask texture.",
+  "preserved": ["ResNet18", "ArcFace identity loss weight 1", "one standard CBAM after layer4", "112x112", "original detection-box occlusion denominator", "the existing small mixed training manifest and all evaluation identities"],
+  "comparison": {
+    "seed": 42,
+    "epochs": 12,
+    "backbone_lr": 0.0001,
+    "head_lr": 0.001,
+    "final_lr_ratio": 0.1,
+    "attribute_weight": 0.01,
+    "pixel_weight": 0.2,
+    "region_weight": 0.1,
+    "structural_weight": 0.05,
+    "identity_weight": 0.1,
+    "restorer_lr": 0.00001
+  },
+  "attribute_head": "2x2 pooled shared post-CBAM features, LayerNorm, 128-unit SiLU MLP; identity backbone unchanged",
+  "recovery_preparation": {
+    "initial": "artifacts/a07_revision_v1/small_development/common_restorer_v2/last.pt",
+    "additional_epochs": 8,
+    "previous_epochs": 4,
+    "input_epoch_offset": 4,
+    "restorer_lr": 0.001,
+    "final_lr_ratio": 0.2,
+    "selection": "minimum validation L1 + 0.1*(1-SSIM), one hash-selected photograph per validation identity over nine levels"
+  },
+  "comparison_selection": "maximum eight-level validation TAR, EER tie-breaker, including epoch zero",
+  "fairness": "All five variants use the same changed learning-rate schedule, data, initialization and comparison budget.",
+  "execution": "Wait for the existing v2 queue. If it meets every development gate, retain it; otherwise run this bounded v3 candidate serially. No automatic test access."
+}
