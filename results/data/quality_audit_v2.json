@@ -1,0 +1,42 @@
+{
+  "parent_manifest_sha256": "f6aca55dedd7b3dda90679dc3f667d77d3fe239ada0a68fb1bdb04e013453858",
+  "manifest_sha256": "ee459599cfd5436707640727de523de0c48069a44c39e3ed62f0cb5da2ea164e",
+  "decisions_sha256": "686f30cc7b33bfac4c630223c8bd29bd6da6dbe95b18b8ee9affef2aefb5b186",
+  "parent_count": 1845,
+  "retained": 1789,
+  "images": {
+    "validation": 176,
+    "train": 1404,
+    "test": 209
+  },
+  "identities": {
+    "train": 151,
+    "validation": 34,
+    "test": 40
+  },
+  "attributes": {
+    "train": {
+      "0": 1073,
+      "1": 331
+    },
+    "validation": {
+      "0": 112,
+      "1": 64
+    },
+    "test": {
+      "0": 137,
+      "1": 72
+    }
+  },
+  "exclusions": {
+    "detected face side below 32 pixels in original image, before detector upscaling": 11,
+    "Detector box/landmarks localize one eye, spectacles or a side patch instead of the complete face; verified against raw source and landmark overlay.": 5,
+    "identity lacks both attributes after detector correction": 40
+  },
+  "lfw_exclusions": 0,
+  "original_files_preserved": true,
+  "development_scores_already_seen": true,
+  "test_model_scores_seen": false,
+  "selection_uses_image_geometry_and_visual_detection_review_not_score_thresholds": true,
+  "previous_mixed_B_s42_v1": "superseded development diagnostic; not a formal baseline for corrected data"
+}

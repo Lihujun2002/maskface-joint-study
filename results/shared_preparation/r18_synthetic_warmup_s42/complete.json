@@ -1,0 +1,10 @@
+{
+  "epochs": 8,
+  "best_key": [
+    0.09005145797598627,
+    -0.2024130317324185
+  ],
+  "seconds_this_invocation": 4094.114644999994,
+  "best_sha256": "c7a63a07ddf14ce7ea6cbd783e72ba419f7edb730f0dda23a63b01a1ce53dd88",
+  "status": "development_only_not_final_result"
+}

@@ -1,0 +1,173 @@
+{
+  "source": "https://pan.baidu.com/s/1XvGepj84SCA9rlVb9rGhEQ",
+  "archive": "D:\\GPT Folder\\X3\\self-built-masked-face-recognition-dataset.zip",
+  "archive_sha256": "2bb67042579584aa1077e9262c38a03e6c863d4791343ec5052974a04866dff4",
+  "raw_clean_directories": 460,
+  "raw_clean_images": 90468,
+  "raw_masked_directories": 481,
+  "raw_masked_images": 2203,
+  "matched_directory_labels": 403,
+  "excluded_overlaps": {
+    "chenglong": [
+      "Jackie_Chan"
+    ],
+    "liudehua": [
+      "Andy_Lau"
+    ],
+    "liuxiang": [
+      "Xiang_Liu"
+    ],
+    "liuxiaoqing": [
+      "Liu_Xiaoqing"
+    ],
+    "liuye": [
+      "Liu_Ye"
+    ],
+    "mowenwei": [
+      "Karen_Mok"
+    ],
+    "tianliang": [
+      "Tian_Liang"
+    ],
+    "wangfei": [
+      "Faye_Wong",
+      "Wang_Fei"
+    ],
+    "xietingfeng": [
+      "Nicholas_Tse"
+    ],
+    "yaoming": [
+      "Yao_Ming"
+    ],
+    "zhangbaizhi": [
+      "Cecilia_Cheung"
+    ],
+    "zhangxueyou": [
+      "Jacky_Cheung"
+    ],
+    "zhangyishan": [
+      "Yishan_Zhang"
+    ],
+    "zhangziyi": [
+      "Zhang_Ziyi"
+    ]
+  },
+  "aliases": {
+    "chenglong": [
+      "Jackie Chan"
+    ],
+    "lilianjie": [
+      "Jet Li"
+    ],
+    "liangchaowei": [
+      "Tony Leung",
+      "Tony Leung Chiu Wai"
+    ],
+    "liudehua": [
+      "Andy Lau"
+    ],
+    "guofucheng": [
+      "Aaron Kwok"
+    ],
+    "zhourunfa": [
+      "Chow Yun Fat"
+    ],
+    "zhouxingchi": [
+      "Stephen Chow"
+    ],
+    "wangfei": [
+      "Faye Wong"
+    ],
+    "chenhuilin": [
+      "Kelly Chen"
+    ],
+    "meiyanfang": [
+      "Anita Mui"
+    ],
+    "zhangxueyou": [
+      "Jacky Cheung"
+    ],
+    "zhangbaizhi": [
+      "Cecilia Cheung"
+    ],
+    "chenguanxi": [
+      "Edison Chen"
+    ],
+    "xietingfeng": [
+      "Nicholas Tse"
+    ],
+    "liujialing": [
+      "Carina Lau"
+    ],
+    "zhangziyi": [
+      "Zhang Ziyi",
+      "Ziyi Zhang"
+    ],
+    "shuqi": [
+      "Shu Qi"
+    ],
+    "zhaowei": [
+      "Vicki Zhao",
+      "Wei Zhao"
+    ],
+    "zhoujielun": [
+      "Jay Chou"
+    ],
+    "caiyilin": [
+      "Jolin Tsai"
+    ],
+    "caizhuoyan": [
+      "Charlene Choi"
+    ],
+    "zhongxintong": [
+      "Gillian Chung"
+    ],
+    "yangqianhua": [
+      "Miriam Yeung"
+    ],
+    "zhangshaohan": [
+      "Angela Chang"
+    ],
+    "wanglihong": [
+      "Leehom Wang"
+    ],
+    "mowenwei": [
+      "Karen Mok"
+    ],
+    "xuruoxuan": [
+      "Vivian Hsu"
+    ],
+    "linxinru": [
+      "Ruby Lin"
+    ],
+    "daipeini": [
+      "Penny Tai"
+    ],
+    "chenyixun": [
+      "Eason Chan"
+    ],
+    "rongzuer": [
+      "Joey Yung"
+    ],
+    "gutianle": [
+      "Louis Koo"
+    ],
+    "huangqiusheng": [
+      "Anthony Wong"
+    ],
+    "yaoming": [
+      "Yao Ming"
+    ],
+    "liuxiang": [
+      "Liu Xiang"
+    ],
+    "guojingjing": [
+      "Guo Jingjing"
+    ]
+  },
+  "selected_identities": 389,
+  "selected_images_before_detection": 5428,
+  "identity_split_seed": 20261128,
+  "model_scores_used": false,
+  "identity_audit_scope": "Dataset-provided directory identity labels; normalized names, token order, documented stage-name aliases, exact image hashes and later image-similarity review. Not a proof that every annotation in the public source is correct."
+}

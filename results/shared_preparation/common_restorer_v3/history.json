@@ -1,0 +1,231 @@
+[
+  {
+    "epoch": 0,
+    "validation": {
+      "mean_l1": 0.05919379510494225,
+      "mean_psnr": 22.111302706930374,
+      "mean_ssim": 0.7607424956642919,
+      "reconstruction_criterion": 0.08311954553851306,
+      "validation_identities": 96,
+      "images": 864,
+      "split": "validation",
+      "selection": "first original hash per identity, nine conditions; independent of model scores"
+    }
+  },
+  {
+    "epoch": 1,
+    "input_epoch": 5,
+    "training_seconds_including_cache": 74.3944174000062,
+    "input_cache_seconds": 0.014428399997996166,
+    "examples": 1189,
+    "learning_rates": [
+      0.001
+    ],
+    "components": {
+      "pixel": 0.14828756851394,
+      "region": 0.1650791556407565,
+      "one_minus_ssim": 0.24881233920361237,
+      "identity_preservation": 0.10755044171904646
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "real_masked": 307,
+      "clean": 154
+    }
+  },
+  {
+    "epoch": 2,
+    "input_epoch": 6,
+    "training_seconds_including_cache": 74.82303800000227,
+    "input_cache_seconds": 0.03968479999457486,
+    "examples": 1178,
+    "learning_rates": [
+      0.0009603875471609677
+    ],
+    "components": {
+      "pixel": 0.1379867489236219,
+      "region": 0.09767486062058973,
+      "one_minus_ssim": 0.23133275686986174,
+      "identity_preservation": 0.098966198196992
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "real_masked": 307,
+      "synthetic": 1075,
+      "clean": 154
+    },
+    "validation": {
+      "mean_l1": 0.04936194392589473,
+      "mean_psnr": 23.673949785806514,
+      "mean_ssim": 0.7729616008560967,
+      "reconstruction_criterion": 0.07206578384028506,
+      "validation_identities": 96,
+      "images": 864,
+      "split": "validation",
+      "selection": "first original hash per identity, nine conditions; independent of model scores"
+    }
+  },
+  {
+    "epoch": 3,
+    "input_epoch": 7,
+    "training_seconds_including_cache": 74.29457689999253,
+    "input_cache_seconds": 0.04827100000693463,
+    "examples": 1180,
+    "learning_rates": [
+      0.0008493959207434936
+    ],
+    "components": {
+      "pixel": 0.13364263997113301,
+      "region": 0.07572926070414862,
+      "one_minus_ssim": 0.23860248913199214,
+      "identity_preservation": 0.0992427980669348
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "clean": 154,
+      "real_masked": 307
+    }
+  },
+  {
+    "epoch": 4,
+    "input_epoch": 8,
+    "training_seconds_including_cache": 75.44764450000366,
+    "input_cache_seconds": 0.03771720000077039,
+    "examples": 1192,
+    "learning_rates": [
+      0.0006890083735825258
+    ],
+    "components": {
+      "pixel": 0.12429929685922678,
+      "region": 0.060494150900775756,
+      "one_minus_ssim": 0.22939879912257993,
+      "identity_preservation": 0.09547862629038938
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "real_masked": 307,
+      "clean": 154
+    },
+    "validation": {
+      "mean_l1": 0.04740954745486508,
+      "mean_psnr": 23.899271343593245,
+      "mean_ssim": 0.7767539447242463,
+      "reconstruction_criterion": 0.06973415298244046,
+      "validation_identities": 96,
+      "images": 864,
+      "split": "validation",
+      "selection": "first original hash per identity, nine conditions; independent of model scores"
+    }
+  },
+  {
+    "epoch": 5,
+    "input_epoch": 9,
+    "training_seconds_including_cache": 75.88686599998618,
+    "input_cache_seconds": 0.0506071999843698,
+    "examples": 1186,
+    "learning_rates": [
+      0.0005109916264174743
+    ],
+    "components": {
+      "pixel": 0.12202259484194784,
+      "region": 0.05213842890421667,
+      "one_minus_ssim": 0.23236023897264296,
+      "identity_preservation": 0.10353675667466643
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "real_masked": 307,
+      "clean": 154
+    }
+  },
+  {
+    "epoch": 6,
+    "input_epoch": 10,
+    "training_seconds_including_cache": 74.94946080000955,
+    "input_cache_seconds": 0.034822699992218986,
+    "examples": 1193,
+    "learning_rates": [
+      0.0003506040792565066
+    ],
+    "components": {
+      "pixel": 0.11665540209472529,
+      "region": 0.04565578280836469,
+      "one_minus_ssim": 0.22670617252463368,
+      "identity_preservation": 0.09535620232602177
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "clean": 154,
+      "real_masked": 307
+    },
+    "validation": {
+      "mean_l1": 0.04184224235400001,
+      "mean_psnr": 25.381664256254833,
+      "mean_ssim": 0.7860947567279692,
+      "reconstruction_criterion": 0.06323276668120309,
+      "validation_identities": 96,
+      "images": 864,
+      "split": "validation",
+      "selection": "first original hash per identity, nine conditions; independent of model scores"
+    }
+  },
+  {
+    "epoch": 7,
+    "input_epoch": 11,
+    "training_seconds_including_cache": 75.26380610000342,
+    "input_cache_seconds": 0.035366700001759455,
+    "examples": 1180,
+    "learning_rates": [
+      0.0002396124528390324
+    ],
+    "components": {
+      "pixel": 0.11104221296007351,
+      "region": 0.042475577292300885,
+      "one_minus_ssim": 0.21991517917584566,
+      "identity_preservation": 0.09230801532108147
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "real_masked": 307,
+      "clean": 154
+    }
+  },
+  {
+    "epoch": 8,
+    "input_epoch": 12,
+    "training_seconds_including_cache": 78.15267560002394,
+    "input_cache_seconds": 0.038586200011195615,
+    "examples": 1189,
+    "learning_rates": [
+      0.0002
+    ],
+    "components": {
+      "pixel": 0.1115497183258339,
+      "region": 0.03949461153593256,
+      "one_minus_ssim": 0.21970292933354166,
+      "identity_preservation": 0.09218260184356503
+    },
+    "train_identity_accuracy": null,
+    "domain_counts": {
+      "synthetic": 1075,
+      "real_masked": 307,
+      "clean": 154
+    },
+    "validation": {
+      "mean_l1": 0.041221812756703,
+      "mean_psnr": 25.565596108083373,
+      "mean_ssim": 0.7878514622096662,
+      "reconstruction_criterion": 0.06243666653573639,
+      "validation_identities": 96,
+      "images": 864,
+      "split": "validation",
+      "selection": "first original hash per identity, nine conditions; independent of model scores"
+    }
+  }
+]

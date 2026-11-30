@@ -1,0 +1,88 @@
+{
+  "protocol": "Official 6000 LFW pairs, 10 folds; pretrained encoder fixed, threshold calibrated on other nine folds",
+  "preprocessing": "MTCNN bounding-box crop, margin 14, 160x160, center_weighted_size; upstream standardization",
+  "model": "VGGFace2 pretrained InceptionResnetV1",
+  "folds": [
+    {
+      "fold": 1,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.9966666666666667,
+      "accuracy_valid_pairs": 0.9966666666666667,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 2,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.995,
+      "accuracy_valid_pairs": 0.995,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 3,
+      "threshold_from_other_nine_folds": 0.44481122493743896,
+      "accuracy_all_600": 0.99,
+      "accuracy_valid_pairs": 0.99,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 4,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.99,
+      "accuracy_valid_pairs": 0.99,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 5,
+      "threshold_from_other_nine_folds": 0.44481122493743896,
+      "accuracy_all_600": 0.9883333333333333,
+      "accuracy_valid_pairs": 0.9883333333333333,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 6,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.995,
+      "accuracy_valid_pairs": 0.995,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 7,
+      "threshold_from_other_nine_folds": 0.4364520311355591,
+      "accuracy_all_600": 0.9866666666666667,
+      "accuracy_valid_pairs": 0.9866666666666667,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 8,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.9966666666666667,
+      "accuracy_valid_pairs": 0.9966666666666667,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 9,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.9933333333333333,
+      "accuracy_valid_pairs": 0.9933333333333333,
+      "valid_pairs": 600
+    },
+    {
+      "fold": 10,
+      "threshold_from_other_nine_folds": 0.40397804975509644,
+      "accuracy_all_600": 0.9966666666666667,
+      "accuracy_valid_pairs": 0.9966666666666667,
+      "valid_pairs": 600
+    }
+  ],
+  "accuracy_mean": 0.9928333333333332,
+  "accuracy_std": 0.00377205448817067,
+  "valid_pairs": 6000,
+  "total_pairs": 6000,
+  "upstream_reported_accuracy": 0.9965,
+  "upstream_reference": "https://github.com/timesler/facenet-pytorch#pretrained-models",
+  "pair_file_sha256": "ea42330c62c92989f9d7c03237ed5d591365e89b3e649747777b70e692dc1592",
+  "weights_sha256": "281cebca8662831adb987a874bdcb36e73f5b1c6dc5ee5878f305e985625d99b",
+  "limitation": "Pretraining/evaluation identity overlap not audited; reproduction is a separate baseline experiment, not the joint model score.",
+  "difference_from_upstream_pp": -0.3666666666666818,
+  "within_two_percentage_points": true
+}

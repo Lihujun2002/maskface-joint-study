@@ -1,0 +1,278 @@
+[
+  {
+    "variant": "AT",
+    "seed": 42,
+    "dataset": "synthetic",
+    "accuracy": 0.8541102077687444,
+    "balanced_accuracy": 0.8494664634146342,
+    "macro_f1": 0.7373983739837399,
+    "confusion_matrix": [
+      [
+        415,
+        77
+      ],
+      [
+        569,
+        3367
+      ]
+    ],
+    "samples": 4428,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "AT",
+    "seed": 42,
+    "dataset": "real",
+    "accuracy": 0.9712918660287081,
+    "balanced_accuracy": 0.9682177615571776,
+    "macro_f1": 0.9682177615571776,
+    "confusion_matrix": [
+      [
+        134,
+        3
+      ],
+      [
+        3,
+        69
+      ]
+    ],
+    "samples": 209,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "AT",
+    "seed": 3407,
+    "dataset": "synthetic",
+    "accuracy": 0.8611111111111112,
+    "balanced_accuracy": 0.8507367886178863,
+    "macro_f1": 0.7448511266166049,
+    "confusion_matrix": [
+      [
+        412,
+        80
+      ],
+      [
+        535,
+        3401
+      ]
+    ],
+    "samples": 4428,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "AT",
+    "seed": 3407,
+    "dataset": "real",
+    "accuracy": 0.9760765550239234,
+    "balanced_accuracy": 0.9751622060016221,
+    "macro_f1": 0.973601111532146,
+    "confusion_matrix": [
+      [
+        134,
+        3
+      ],
+      [
+        2,
+        70
+      ]
+    ],
+    "samples": 209,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "AT",
+    "seed": 2026,
+    "dataset": "synthetic",
+    "accuracy": 0.8425925925925926,
+    "balanced_accuracy": 0.8554369918699187,
+    "macro_f1": 0.7281510571383649,
+    "confusion_matrix": [
+      [
+        429,
+        63
+      ],
+      [
+        634,
+        3302
+      ]
+    ],
+    "samples": 4428,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "AT",
+    "seed": 2026,
+    "dataset": "real",
+    "accuracy": 0.9569377990430622,
+    "balanced_accuracy": 0.9539740470397404,
+    "macro_f1": 0.9524820007578628,
+    "confusion_matrix": [
+      [
+        132,
+        5
+      ],
+      [
+        4,
+        68
+      ]
+    ],
+    "samples": 209,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "ART",
+    "seed": 42,
+    "dataset": "synthetic",
+    "accuracy": 0.8667570009033424,
+    "balanced_accuracy": 0.8628048780487805,
+    "macro_f1": 0.7545350304252088,
+    "confusion_matrix": [
+      [
+        422,
+        70
+      ],
+      [
+        520,
+        3416
+      ]
+    ],
+    "samples": 4428,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "ART",
+    "seed": 42,
+    "dataset": "real",
+    "accuracy": 0.9712918660287081,
+    "balanced_accuracy": 0.9682177615571776,
+    "macro_f1": 0.9682177615571776,
+    "confusion_matrix": [
+      [
+        134,
+        3
+      ],
+      [
+        3,
+        69
+      ]
+    ],
+    "samples": 209,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "ART",
+    "seed": 3407,
+    "dataset": "synthetic",
+    "accuracy": 0.8681120144534779,
+    "balanced_accuracy": 0.8564532520325203,
+    "macro_f1": 0.7539749106834335,
+    "confusion_matrix": [
+      [
+        414,
+        78
+      ],
+      [
+        506,
+        3430
+      ]
+    ],
+    "samples": 4428,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "ART",
+    "seed": 3407,
+    "dataset": "real",
+    "accuracy": 0.9569377990430622,
+    "balanced_accuracy": 0.9572688564476886,
+    "macro_f1": 0.9527825890503803,
+    "confusion_matrix": [
+      [
+        131,
+        6
+      ],
+      [
+        3,
+        69
+      ]
+    ],
+    "samples": 209,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "ART",
+    "seed": 2026,
+    "dataset": "synthetic",
+    "accuracy": 0.5718157181571816,
+    "balanced_accuracy": 0.5350609756097561,
+    "macro_f1": 0.4547138047138047,
+    "confusion_matrix": [
+      [
+        240,
+        252
+      ],
+      [
+        1644,
+        2292
+      ]
+    ],
+    "samples": 4428,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  },
+  {
+    "variant": "ART",
+    "seed": 2026,
+    "dataset": "real",
+    "accuracy": 0.5502392344497608,
+    "balanced_accuracy": 0.4658353609083536,
+    "macro_f1": 0.455970314576872,
+    "confusion_matrix": [
+      [
+        101,
+        36
+      ],
+      [
+        58,
+        14
+      ]
+    ],
+    "samples": 209,
+    "class_order": [
+      "unmasked",
+      "masked"
+    ]
+  }
+]

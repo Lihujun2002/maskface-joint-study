@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "requested_epochs": 4,
+  "missing_epochs": [],
+  "maximum_base_samples_per_epoch": 1024,
+  "complete": true,
+  "input_signature": "67ac2c46854f151ce3090ad4264fa3dd0ca743a30ce5ec218679d638bbeb0609",
+  "selected_original_images": 1486,
+  "observed_original_images": 1113,
+  "distinct_synthetic_versions_excluding_horizontal_mirrors": 2894,
+  "distinct_all_cached_inputs_excluding_horizontal_mirrors": 3424,
+  "conservative_synthetic_construction_fraction": 0.6607305936073059,
+  "construction_fraction_pass": true,
+  "sampling_domain_counts": {
+    "synthetic": 2894,
+    "real_masked": 792,
+    "clean": 410
+  },
+  "synthetic_rate_counts": {
+    "0.1": 365,
+    "0.2": 395,
+    "0.3": 337,
+    "0.4": 382,
+    "0.5": 334,
+    "0.6": 375,
+    "0.7": 341,
+    "0.8": 365
+  },
+  "maximum_bbox_fraction_error": 0.00012610340479196624,
+  "bbox_fraction_tolerance": 0.01,
+  "area_pass": true,
+  "evidence": [
+    {
+      "epoch": 1,
+      "cache": "input_cache\\67ac2c46854f151c\\epoch_001.npy",
+      "sha256": "e0cf8d942c0a6cc55b4698aecb620a6402e16d3310eea09688d62d1f09a256cc",
+      "ledger_sha256": "122656bb2f15d523c79b1427b0d9361994d62afe11bd3ff627f8c31f287855e6"
+    },
+    {
+      "epoch": 2,
+      "cache": "input_cache\\67ac2c46854f151c\\epoch_002.npy",
+      "sha256": "4ecbb04980fb436dde8de996296f8816530ecd86168ca395505c4fbeb223800c",
+      "ledger_sha256": "82404a37f60126f7700ea3d8443e311869acf3c81a02383ac4d339b5a7d341b2"
+    },
+    {
+      "epoch": 3,
+      "cache": "input_cache\\67ac2c46854f151c\\epoch_003.npy",
+      "sha256": "d8f25f38090f7e570bb16731762fce45f388ff7a8ab977bed7075ca022f27a42",
+      "ledger_sha256": "88a59d033af1fa4e0663c89c678756be953b6dd9cbafd5814277b955c91ce59d"
+    },
+    {
+      "epoch": 4,
+      "cache": "input_cache\\67ac2c46854f151c\\epoch_004.npy",
+      "sha256": "f68f61f8ce77575850cbdbb6cfb317e12549fdcedfd1be02f45a2333a683b299",
+      "ledger_sha256": "1f524f810f234dbb2d7eed9b58ccff00b19a0ddb05650ee0cedaeddca1ad2cd3"
+    }
+  ],
+  "interpretation": "Distinct generated views are not independent people; counts do not establish statistical sample independence."
+}

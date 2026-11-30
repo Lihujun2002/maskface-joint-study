@@ -1,0 +1,314 @@
+{
+  "confirmatory_tests": [
+    {
+      "comparison": "ART-B",
+      "metric": "mean_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 12.901322001888573,
+      "control_mean_pct": 12.747875354107649,
+      "gain_pp": 0.15344664778092623,
+      "difference_sd_pp": 0.8800008491709491,
+      "differences_pp": [
+        -0.1770538243626052,
+        -0.5134560906515567,
+        1.1508498583569406
+      ],
+      "raw_exact_signed_rank_p": 1.0,
+      "raw_paired_t_p": 0.7911494998248508,
+      "t_interval_95_pp": [
+        -2.0325966479898523,
+        2.339489943551705
+      ],
+      "primary_raw_p": 0.7911494998248508,
+      "primary_test_used": "paired_t",
+      "holm_adjusted_p": 0.9619013385397337
+    },
+    {
+      "comparison": "A-B",
+      "metric": "high_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 10.280925401322001,
+      "control_mean_pct": 10.210103871576958,
+      "gain_pp": 0.07082152974504236,
+      "difference_sd_pp": 0.09368807758727338,
+      "differences_pp": [
+        0.17705382436260658,
+        0.035410764872520484,
+        0.0
+      ],
+      "raw_exact_signed_rank_p": 0.5,
+      "raw_paired_t_p": 0.32063377951324457,
+      "t_interval_95_pp": [
+        -0.16191255692801018,
+        0.3035556164180949
+      ],
+      "primary_raw_p": 0.32063377951324457,
+      "primary_test_used": "paired_t",
+      "holm_adjusted_p": 0.9619013385397337
+    },
+    {
+      "comparison": "ART-B",
+      "metric": "high_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 10.670443814919734,
+      "control_mean_pct": 10.210103871576958,
+      "gain_pp": 0.460339943342776,
+      "difference_sd_pp": 0.6461858212073175,
+      "differences_pp": [
+        0.1416430594900861,
+        0.035410764872520484,
+        1.2039660056657215
+      ],
+      "raw_exact_signed_rank_p": 0.25,
+      "raw_paired_t_p": 0.3425617413485742,
+      "t_interval_95_pp": [
+        -1.1448746238967853,
+        2.0655545105823374
+      ],
+      "primary_raw_p": 0.3425617413485742,
+      "primary_test_used": "paired_t",
+      "holm_adjusted_p": 0.9619013385397337
+    }
+  ],
+  "exploratory_module_tests": [
+    {
+      "comparison": "A-B",
+      "metric": "mean_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 12.77148253068933,
+      "control_mean_pct": 12.747875354107649,
+      "gain_pp": 0.02360717658168171,
+      "difference_sd_pp": 0.22419050889072936,
+      "differences_pp": [
+        0.26558073654391057,
+        -0.1770538243626052,
+        -0.017705382436260242
+      ],
+      "raw_exact_signed_rank_p": 1.0,
+      "raw_paired_t_p": 0.8720941041217796,
+      "t_interval_95_pp": [
+        -0.5333129211633751,
+        0.5805272743267387
+      ],
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "comparison": "ART-AR",
+      "metric": "mean_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 12.901322001888573,
+      "control_mean_pct": 12.877714825306894,
+      "gain_pp": 0.023607176581680784,
+      "difference_sd_pp": 0.02704541840743549,
+      "differences_pp": [
+        0.05311614730878211,
+        0.017705382436260242,
+        0.0
+      ],
+      "raw_exact_signed_rank_p": 0.5,
+      "raw_paired_t_p": 0.26970325665978123,
+      "t_interval_95_pp": [
+        -0.0435773672134637,
+        0.09079172037682526
+      ],
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "comparison": "ART-AT",
+      "metric": "mean_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 12.901322001888573,
+      "control_mean_pct": 12.730169971671387,
+      "gain_pp": 0.17115203021718514,
+      "difference_sd_pp": 0.7266400544363055,
+      "differences_pp": [
+        -0.21246458923512845,
+        -0.2832861189801722,
+        1.009206798866856
+      ],
+      "raw_exact_signed_rank_p": 1.0,
+      "raw_paired_t_p": 0.7228273086480614,
+      "t_interval_95_pp": [
+        -1.6339219318539848,
+        1.9762259922883552
+      ],
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "comparison": "AT-A",
+      "metric": "mean_tar",
+      "seeds": [
+        42,
+        3407,
+        2026
+      ],
+      "improved_mean_pct": 12.730169971671387,
+      "control_mean_pct": 12.77148253068933,
+      "gain_pp": -0.041312559017940564,
+      "difference_sd_pp": 0.19502728566877053,
+      "differences_pp": [
+        -0.2301699716713873,
+        -0.05311614730877934,
+        0.15934844192634495
+      ],
+      "raw_exact_signed_rank_p": 0.75,
+      "raw_paired_t_p": 0.7488763988330428,
+      "t_interval_95_pp": [
+        -0.5257871941620343,
+        0.4431620761261532
+      ],
+      "holm_adjusted_p": 1.0
+    }
+  ],
+  "requirements": {
+    "validation_mean_tar_gain_at_least_6pp": false,
+    "test_mean_tar_gain_at_least_6pp": false,
+    "attention_high_tar_gain": true,
+    "attention_high_eer_reduction": true,
+    "complete_high_tar_gain": true,
+    "complete_high_eer_reduction": true,
+    "attribute_identity_or_convergence_gain": true,
+    "restoration_identity_gain": true,
+    "synthetic_attribute_at_least_95pct": false,
+    "real_attribute_at_least_95pct": false,
+    "attention_high_tar_significant": false,
+    "complete_high_tar_significant": false
+  },
+  "all_performance_targets_met": false,
+  "attribute_accuracy": {
+    "synthetic": 0.7688949111713339,
+    "real": 0.8261562998405103
+  },
+  "validation_mean_tar_gain_pp": -0.2930245854774161,
+  "attribute_identity_gain": true,
+  "attribute_convergence_gain": false,
+  "convergence_analysis": {
+    "protocol": {
+      "metric": "validation eight-level mean TAR",
+      "target": "control epoch-zero TAR plus 0.01 absolute (one percentage point)",
+      "gain_absolute": 0.01,
+      "comparisons": [
+        [
+          "AT",
+          "A"
+        ],
+        [
+          "ART",
+          "AR"
+        ]
+      ],
+      "primary_auxiliary_comparison": [
+        "ART",
+        "AR"
+      ],
+      "interpretation": "First observed evaluation epoch reaching the same target; unreached runs are right-censored at the complete budget. Fewer epochs do not imply less wall-clock time. Consistent improvement requires all three treated runs to reach earlier than their paired controls."
+    },
+    "comparisons": [
+      {
+        "comparison": "AT-A",
+        "seeds": [
+          {
+            "seed": 42,
+            "target_tar": 0.11870497427101201,
+            "improved_epoch": null,
+            "control_epoch": null,
+            "improved_censored": true,
+            "control_censored": true,
+            "budget_epochs": 4,
+            "improved_reaches_earlier": false
+          },
+          {
+            "seed": 3407,
+            "target_tar": 0.11870497427101201,
+            "improved_epoch": null,
+            "control_epoch": null,
+            "improved_censored": true,
+            "control_censored": true,
+            "budget_epochs": 4,
+            "improved_reaches_earlier": false
+          },
+          {
+            "seed": 2026,
+            "target_tar": 0.11870497427101201,
+            "improved_epoch": null,
+            "control_epoch": null,
+            "improved_censored": true,
+            "control_censored": true,
+            "budget_epochs": 4,
+            "improved_reaches_earlier": false
+          }
+        ],
+        "consistent_earlier_reaching": false
+      },
+      {
+        "comparison": "ART-AR",
+        "seeds": [
+          {
+            "seed": 42,
+            "target_tar": 0.12256432246998283,
+            "improved_epoch": null,
+            "control_epoch": null,
+            "improved_censored": true,
+            "control_censored": true,
+            "budget_epochs": 4,
+            "improved_reaches_earlier": false
+          },
+          {
+            "seed": 3407,
+            "target_tar": 0.12256432246998283,
+            "improved_epoch": null,
+            "control_epoch": null,
+            "improved_censored": true,
+            "control_censored": true,
+            "budget_epochs": 4,
+            "improved_reaches_earlier": false
+          },
+          {
+            "seed": 2026,
+            "target_tar": 0.12256432246998283,
+            "improved_epoch": null,
+            "control_epoch": null,
+            "improved_censored": true,
+            "control_censored": true,
+            "budget_epochs": 4,
+            "improved_reaches_earlier": false
+          }
+        ],
+        "consistent_earlier_reaching": false
+      }
+    ],
+    "scope": "Validation optimization progress at discrete evaluation times, not independent test accuracy or elapsed-time superiority."
+  },
+  "statistical_significance": {
+    "ART-B:mean_tar": false,
+    "A-B:high_tar": false,
+    "ART-B:high_tar": false
+  },
+  "statistics_scope": "Training seeds are repeat units; image pairs and occlusion levels are not independent repeats. Paired t inference and intervals assume approximately normal seed-level differences, an assumption that cannot be reliably checked with three seeds; conditional on shared pretraining and this test partition. Exact sensitivity p values are also reported.",
+  "three_seed_module_tests": "Exploratory; the smallest two-sided exact p is 0.25 with three nonzero pairs.",
+  "independent_low_far_check_passed": true
+}

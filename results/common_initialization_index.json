@@ -1,0 +1,22 @@
+[
+  {
+    "original_path": "artifacts\\a07_revision_v1\\small_development\\common_restorer_v3\\best.pt",
+    "delivery_path": "实验依据\\shared_preparation\\common_restorer_v3\\best.pt",
+    "sha256": "983c7798af48c5b2616f7a04774398ffe9dbd835a7ec76ec131d00c79d5322ad"
+  },
+  {
+    "original_path": "artifacts\\a07_revision_v1\\small_development\\common_restorer_v2\\last.pt",
+    "delivery_path": "实验依据\\shared_preparation\\common_restorer_v2\\last.pt",
+    "sha256": "2b69bbf186a95eb0c11a2af9018d33883c6f0d83de352acbfab50f6ded70249d"
+  },
+  {
+    "original_path": "artifacts\\a07_revision_v1\\development\\r18_synthetic_warmup_s42\\best.pt",
+    "delivery_path": "实验依据\\shared_preparation\\r18_synthetic_warmup_s42\\best.pt",
+    "sha256": "c7a63a07ddf14ce7ea6cbd783e72ba419f7edb730f0dda23a63b01a1ce53dd88"
+  },
+  {
+    "original_path": "artifacts\\a07_revision_v1\\development\\r18_clean_refinement_s42_v2\\best.pt",
+    "delivery_path": "实验依据\\shared_preparation\\r18_clean_refinement_s42_v2\\best.pt",
+    "sha256": "d1f6a21640872fa5ef8243f2c6df937778eb0ae1f4384606684f712e0650c701"
+  }
+]

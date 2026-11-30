@@ -1,0 +1,197 @@
+{
+  "decision_sha256": "9066cff28a063b255af3a1a89f557f2f0ed91b4e12a43f389a608c888a76cbf0",
+  "audits": {
+    "lfw": {
+      "retained": 4182,
+      "quality_exclusions": 0
+    },
+    "rmfrd": {
+      "previous_detection_retained": 3787,
+      "retained": 1845,
+      "quality_exclusions": 1942,
+      "failure_reasons": {
+        "less than half of aligned frame contains source pixels": 1479,
+        "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status": 9,
+        "visibly graphical mask overlay; not a real-mask photograph": 11,
+        "same source photograph under conflicting supplied identity labels; exclude both copies without inferring the person identity": 2,
+        "identity no longer has both valid masked and unmasked photographs": 441
+      },
+      "images": {
+        "validation": 185,
+        "train": 1449,
+        "test": 211
+      },
+      "identities": {
+        "train": 155,
+        "validation": 35,
+        "test": 40
+      },
+      "attribute_counts": {
+        "train": {
+          "0": 1107,
+          "1": 342
+        },
+        "validation": {
+          "0": 118,
+          "1": 67
+        },
+        "test": {
+          "0": 137,
+          "1": 74
+        }
+      },
+      "manifest_sha256": "f6aca55dedd7b3dda90679dc3f667d77d3fe239ada0a68fb1bdb04e013453858"
+    }
+  },
+  "all_raw_inputs_preserved": true,
+  "model_scores_used": false,
+  "real_scores_computed_before_quality_freeze": false,
+  "rules": {
+    "date": "2026-11-28",
+    "mask_reviews": 505,
+    "clean_random_reviews": 180,
+    "clean_sample_errors_observed": 0,
+    "aligned_source_pixel_fraction_minimum": 0.5,
+    "exclusions": [
+      {
+        "original_id": "a786208ce14799346e9355752517091b428a59c6ea0e1b14d9f2d47ccaf000ed",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\duhaitao\\1_0_19.jpg",
+        "review_index": 43,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "e8a05f67e7c9887a6add09ee0ea344124b3a9d98e16bbbc64af5c6997974837e",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\guanxiaotong\\1_0_10.jpg",
+        "review_index": 57,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "e5f6aeef8f0d56a2c5c4d1b1a513ff7531aecce79f62a0f204754ce3abb2e275",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\liruotong\\0_0_e24a2a6dly1gbcrlce1guj20u018oe81.jpg",
+        "review_index": 144,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "46448c5550dc0c43c4b0096fd907088facaf5b37b18375e50560174b9713a2b7",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\liruotong\\0_0_007cVsE4gy1gbdiefxf9ej30u018on8v.jpg",
+        "review_index": 145,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "c9901e7ea812a05af42a7aa04a8aec6026c87d0a663846168ad97cb722e52d7b",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\liruotong\\0_0_e24a2a6dly1gbcrlmu4mmj20u01aye81.jpg",
+        "review_index": 146,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "af90ecc743de239bcb3a25a8924c84c0e39ac2c9313b9b099c12b5ce8b431066",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\liuchutian\\0_0_1.jpg",
+        "review_index": 147,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "25bf8541ff26c4e1fab1a1686913a463e98c010b6f16a8fd28c4cf0d6000f75d",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\lufangsheng\\0_0_0.jpg",
+        "review_index": 175,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "5f5bb894c819eeb66b8cc779c480c16fd7a169e62488e22ba86bec11cc14a2d8",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\luyi\\0_0_2.jpg",
+        "review_index": 181,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "33a252dddc7452ba5736fef115e6567bf23888eb3aa6b424187fa3101000450c",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\nini\\1_0_1.jpg",
+        "review_index": 205,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "b5a9d7fe7b0049922cd289407d875be571a3e7b222831d2028121f9420763eee",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\qiaoxin\\1_0_3.jpg",
+        "review_index": 216,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "937c23a9abcdf1e82f9858f7a42c93dc3edc40613fb685864309372a3f5aa29e",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\qinhao\\1_0_0.jpg",
+        "review_index": 217,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "ee4624e40df25082e3ec43220af2be45ad61eaae32c7476933c6d33c584b164e",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\shenteng\\0_0_3.jpg",
+        "review_index": 236,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "e436545b8ca14a8a8cb7952c0531116b1a020926cab83c2b3ea097bde217e199",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\shuqi\\1_0_0.jpg",
+        "review_index": 238,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "1257fc972422649ad3c963064e9cf88feb8a06d990546224e5a6bfad42cd7eaa",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\wangfeng\\0_0_0.jpg",
+        "review_index": 279,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "bd61905ed38b3d5d33062717d4b8144730a49f604c498be5997c9d48fa85937b",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\yanyikuan\\0_0_1.jpg",
+        "review_index": 388,
+        "reason": "visibly graphical mask overlay; not a real-mask photograph"
+      },
+      {
+        "original_id": "bf0c593e87307ba57ef843e403cdc5742d606d0c344981c971f19ae8749e111a",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\zhangdanfeng\\1_0_┼·╫ó 2020-02-24 205852.png",
+        "review_index": 403,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "8bfaf8306074dbf4d432f29662228e60d017fb06f8be63f4391b7e49ca77bac2",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\zhanghuiwen\\1_0_8.jpg",
+        "review_index": 410,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "dd70271f5e6eb662a092fa3f4d1544a397985c0cb239b8437e60c7037bc06e69",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\zhanghuiwen\\0_0_2.jpg",
+        "review_index": 411,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "3222081da07691bc33e5b6929ea2a4929b468898572193d71979c62773027caf",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\zhangyixing\\0_0_40.jpg",
+        "review_index": 438,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "95dc3cc869f9d5930bc9a92d6abd13a550cac2846f514956e6279c3b6cd00536",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\zhaoyazhi\\0_0_6.jpg",
+        "review_index": 455,
+        "reason": "absent, non-occluding, or ambiguous mask; omit from masked-face identity/attribute benchmark rather than relabel correct-wearing status"
+      },
+      {
+        "original_id": "e5d99c9a63b2fe01962bcf58600c16dfee2605b3035f7a470729a513a1432ddb",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\liutao\\0_0_14.jpg",
+        "reason": "same source photograph under conflicting supplied identity labels; exclude both copies without inferring the person identity"
+      },
+      {
+        "original_id": "38afd58a65f976bf268113e6d0a62ee0d849b8f6b10fc126aae277468d269340",
+        "source": "data\\raw\\rmfrd\\selected\\self-built-masked-face-recognition-dataset\\AFDB_masked_face_dataset\\wangzuxian\\0_0_10.jpg",
+        "reason": "same source photograph under conflicting supplied identity labels; exclude both copies without inferring the person identity"
+      }
+    ],
+    "near_duplicate_review": {
+      "candidates": 11,
+      "confirmed_duplicate_pair_indices": [
+        6
+      ],
+      "others": "different source photographs; hash collisions"
+    },
+    "scope": "pixel-level data quality and visible mask annotation only; no learned identity scores used; preserve all original files and labels"
+  },
+  "coverage_note": "Report acquisition, detection, alignment and label exclusions separately; retained-set TAR is conditional on preprocessing success."
+}

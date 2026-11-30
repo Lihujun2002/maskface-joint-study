@@ -1,0 +1,2008 @@
+[
+  {
+    "DOI": "10.1109/cvpr.2016.90",
+    "title": [
+      "Deep Residual Learning for Image Recognition"
+    ],
+    "author": [
+      {
+        "given": "Kaiming",
+        "family": "He",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiangyu",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shaoqing",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jian",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          6
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          6
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "770-778",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/cvpr.2016.90"
+  },
+  {
+    "DOI": "10.1007/978-3-030-01234-2_1",
+    "title": [
+      "CBAM: Convolutional Block Attention Module"
+    ],
+    "author": [
+      {
+        "given": "Sanghyun",
+        "family": "Woo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jongchan",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joon-Young",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "In So",
+        "family": "Kweon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Lecture Notes in Computer Science",
+      "Computer Vision – ECCV 2018"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          10,
+          6
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "3-19",
+    "article-number": null,
+    "publisher": "Springer International Publishing",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-3-030-01234-2_1"
+  },
+  {
+    "DOI": "10.1109/cvpr.2019.00482",
+    "title": [
+      "ArcFace: Additive Angular Margin Loss for Deep Face Recognition"
+    ],
+    "author": [
+      {
+        "given": "Jiankang",
+        "family": "Deng",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Imperial College London"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jia",
+        "family": "Guo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "insightface"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Niannan",
+        "family": "Xue",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Imperial College London"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefanos",
+        "family": "Zafeiriou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Imperial College Londong"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          6
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          6
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "4685-4694",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/cvpr.2019.00482"
+  },
+  {
+    "DOI": "10.1109/lsp.2016.2603342",
+    "title": [
+      "Joint Face Detection and Alignment Using Multitask Cascaded Convolutional Networks"
+    ],
+    "author": [
+      {
+        "given": "Kaipeng",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhanpeng",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhifeng",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yu",
+        "family": "Qiao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Signal Processing Letters"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          10
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "23",
+    "issue": "10",
+    "page": "1499-1503",
+    "article-number": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1109/lsp.2016.2603342"
+  },
+  {
+    "DOI": "10.1109/tbiom.2023.3242085",
+    "title": [
+      "Masked Face Recognition Dataset and Application"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9796-488X",
+        "authenticated-orcid": false,
+        "given": "Zhongyuan",
+        "family": "Wang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, Wuhan University, Wuhan, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4882-5787",
+        "authenticated-orcid": false,
+        "given": "Baojin",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, Wuhan University, Wuhan, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8277-797X",
+        "authenticated-orcid": false,
+        "given": "Guangcheng",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, Wuhan University, Wuhan, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9366-951X",
+        "authenticated-orcid": false,
+        "given": "Peng",
+        "family": "Yi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, Wuhan University, Wuhan, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4055-7503",
+        "authenticated-orcid": false,
+        "given": "Kui",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, Wuhan University, Wuhan, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Biometrics, Behavior, and Identity Science"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          4
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "5",
+    "issue": "2",
+    "page": "298-304",
+    "article-number": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1109/tbiom.2023.3242085"
+  },
+  {
+    "DOI": "10.1109/tifs.2023.3280717",
+    "title": [
+      "Joint Holistic and Masked Face Recognition"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0776-3719",
+        "authenticated-orcid": false,
+        "given": "Yuhao",
+        "family": "Zhu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Postgraduate Department, China Academy of Railway Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0126-1726",
+        "authenticated-orcid": false,
+        "given": "Min",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Artificial Intelligence, Beijing Normal University, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hui",
+        "family": "Jing",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Computing Technology, China Academy of Railway Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Linlin",
+        "family": "Dai",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Computing Technology, China Academy of Railway Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4029-9935",
+        "authenticated-orcid": false,
+        "given": "Zhenan",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "CRIPAC, NLPR, CASIA, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-6432-7211",
+        "authenticated-orcid": false,
+        "given": "Ping",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Academy of Railway Sciences Corporation Ltd., Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Information Forensics and Security"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "18",
+    "issue": null,
+    "page": "3388-3400",
+    "article-number": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1109/tifs.2023.3280717"
+  },
+  {
+    "DOI": "10.1016/j.patrec.2023.08.014",
+    "title": [
+      "Hypersphere guided embedding for masked face recognition"
+    ],
+    "author": [
+      {
+        "given": "Kai",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2702-4136",
+        "authenticated-orcid": false,
+        "given": "Xiaobin",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0780-658X",
+        "authenticated-orcid": false,
+        "given": "Song-Lu",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Feng",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Xu-Cheng",
+        "family": "Yin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Lei",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Pattern Recognition Letters"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          10
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "174",
+    "issue": null,
+    "page": "46-51",
+    "article-number": null,
+    "publisher": "Elsevier BV",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/j.patrec.2023.08.014"
+  },
+  {
+    "DOI": "10.1016/j.patcog.2024.110574",
+    "title": [
+      "Masked face recognition using domain adaptation"
+    ],
+    "author": [
+      {
+        "given": "Yu-Chieh",
+        "family": "Huang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0008-1845-1308",
+        "authenticated-orcid": false,
+        "given": "David Akas Bedjo",
+        "family": "Rahardjo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0003-2754-928X",
+        "authenticated-orcid": false,
+        "given": "Ren-Hau",
+        "family": "Shiue",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8795-1911",
+        "authenticated-orcid": false,
+        "given": "Homer H.",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Pattern Recognition"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "153",
+    "issue": null,
+    "page": "110574",
+    "article-number": "110574",
+    "publisher": "Elsevier BV",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/j.patcog.2024.110574"
+  },
+  {
+    "DOI": "10.1109/tifs.2023.3322600",
+    "title": [
+      "Masked Face Transformer"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3957-8590",
+        "authenticated-orcid": false,
+        "given": "Weisong",
+        "family": "Zhao",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4636-9677",
+        "authenticated-orcid": false,
+        "given": "Xiangyu",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kaiwen",
+        "family": "Guo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8846-1853",
+        "authenticated-orcid": false,
+        "given": "Haichao",
+        "family": "Shi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1630-6058",
+        "authenticated-orcid": false,
+        "given": "Xiao-Yu",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0791-189X",
+        "authenticated-orcid": false,
+        "given": "Zhen",
+        "family": "Lei",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Information Forensics and Security"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "19",
+    "issue": null,
+    "page": "265-279",
+    "article-number": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1109/tifs.2023.3322600"
+  },
+  {
+    "DOI": "10.1109/mapr63514.2024.10661046",
+    "title": [
+      "Masked Face Recognition on Limited Training Data"
+    ],
+    "author": [
+      {
+        "given": "Phuoc-Sang",
+        "family": "Pham",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Science, VNU-HCM,Faculty of Information Technology,Vietnam"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Minh-Kha",
+        "family": "Nguyen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Science, VNU-HCM,Faculty of Information Technology,Vietnam"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Minh-Hien",
+        "family": "Le",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Science, VNU-HCM,Faculty of Information Technology,Vietnam"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Minh-Triet",
+        "family": "Tran",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Science, VNU-HCM,Faculty of Information Technology,Vietnam"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Trung-Nghia",
+        "family": "Le",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Science, VNU-HCM,Faculty of Information Technology,Vietnam"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2024 International Conference on Multimedia Analysis and Pattern Recognition (MAPR)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "1-6",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/mapr63514.2024.10661046"
+  },
+  {
+    "DOI": "10.6109/jkiice.2023.27.3.356",
+    "title": [
+      "Adaptive Face Recognition for Masked Face Images"
+    ],
+    "author": [
+      {
+        "given": "Seung-Ho",
+        "family": "Lee",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Journal of the Korea Institute of Information and Communication Engineering"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          31
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          31
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "27",
+    "issue": "3",
+    "page": "356-362",
+    "article-number": null,
+    "publisher": "Korea Institute of Information and Communication Engineering (Nurimedia)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.6109/jkiice.2023.27.3.356"
+  },
+  {
+    "DOI": "10.1007/s11042-023-16571-8",
+    "title": [
+      "Explainable masked face recognition"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-4430-8165",
+        "authenticated-orcid": false,
+        "given": "Anjali",
+        "family": "T",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Masilamani",
+        "family": "V",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Multimedia Tools and Applications"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          11
+        ]
+      ]
+    },
+    "published-print": null,
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          11
+        ]
+      ]
+    },
+    "volume": "83",
+    "issue": "10",
+    "page": "31123-31138",
+    "article-number": null,
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1007/s11042-023-16571-8"
+  },
+  {
+    "DOI": "10.1109/cvpr.2015.7298682",
+    "title": [
+      "FaceNet: A unified embedding for face recognition and clustering"
+    ],
+    "author": [
+      {
+        "given": "Florian",
+        "family": "Schroff",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dmitry",
+        "family": "Kalenichenko",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "James",
+        "family": "Philbin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "815-823",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/cvpr.2015.7298682"
+  },
+  {
+    "DOI": "10.1109/fg.2018.00020",
+    "title": [
+      "VGGFace2: A Dataset for Recognising Faces across Pose and Age"
+    ],
+    "author": [
+      {
+        "given": "Qiong",
+        "family": "Cao",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Li",
+        "family": "Shen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Weidi",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Omkar M.",
+        "family": "Parkhi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew",
+        "family": "Zisserman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2018 13th IEEE International Conference on Automatic Face &amp; Gesture Recognition (FG 2018)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          5
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          5
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "67-74",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/fg.2018.00020"
+  },
+  {
+    "DOI": "10.1109/iatmsi60426.2024.10502484",
+    "title": [
+      "Face Recognition under Occlusion: An efficient Handcrafted Feature &amp; SVM based Approach"
+    ],
+    "author": [
+      {
+        "given": "Ajay",
+        "family": "Thatere",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Yeshwantrao Chavan College of Engineering,Department of Electronics Engineering,Nagpur,M.S.,India,441110"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Akshaykumar",
+        "family": "Meshram",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Yeshwantrao Chavan College of Engineering,Department of Applied Mathematics,Nagpur,M.S.,India,441110"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Prateek",
+        "family": "Verma",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Datta Meghe Institute of Medical Sciences (Deemed to be University) Sawangi (Meghe),Faculty of Engineering and Technology,Wardha,M. S.,India,442004"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ashish",
+        "family": "Jirapure",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Priyadarshini College of Engineering,Department of Electronics &amp; Telecommunication Engineering,Nagpur,M. S.,India,440019"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2024 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          14
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          14
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "1-5",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/iatmsi60426.2024.10502484"
+  },
+  {
+    "DOI": "10.1007/978-981-97-5227-0_14",
+    "title": [
+      "Masked Face Recognition Using Deep Learning"
+    ],
+    "author": [
+      {
+        "given": "Amit Kumar",
+        "family": "Mishra",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Geetansh",
+        "family": "Verma",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aarushi",
+        "family": "Singh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vishal",
+        "family": "Kumar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manoj",
+        "family": "Diwakar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Prabhishek",
+        "family": "Singh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Lecture Notes in Electrical Engineering",
+      "Proceedings of 4th International Conference on Machine Learning, Advances in Computing, Renewable Energy and Communication"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          23
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "139-148",
+    "article-number": null,
+    "publisher": "Springer Nature Singapore",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-981-97-5227-0_14"
+  },
+  {
+    "DOI": "10.1007/978-981-96-2694-6_16",
+    "title": [
+      "Face Recognition Using Improved Masked Face (IMF) Dataset"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6655-4450",
+        "authenticated-orcid": false,
+        "given": "C. L.",
+        "family": "Biji",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3668-7433",
+        "authenticated-orcid": false,
+        "given": "Silpa",
+        "family": "Bhaskaran",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0009-3619-8868",
+        "authenticated-orcid": false,
+        "given": "K.",
+        "family": "Sheeba",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0003-3567-2106",
+        "authenticated-orcid": false,
+        "given": "Chithra",
+        "family": "Kishore",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Lecture Notes in Networks and Systems",
+      "Fifth Congress on Intelligent Systems"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          27
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "233-245",
+    "article-number": null,
+    "publisher": "Springer Nature Singapore",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-981-96-2694-6_16"
+  },
+  {
+    "DOI": "10.1109/iccasit66611.2025.11348781",
+    "title": [
+      "Masked Face Recognition under Different Backbones"
+    ],
+    "author": [
+      {
+        "given": "Bo",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "TravelSky Technology Limited,Beijing,China,101300"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ming",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TravelSky Technology Limited,Beijing,China,101300"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Kun",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TravelSky Technology Limited,Beijing,China,101300"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Lei",
+        "family": "Bian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TravelSky Mobile Technology Limited,Beijing,China,100087"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yi",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Computer Science Sichuan University,Chengdu,China,610000"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2025 IEEE 7th International Conference on Civil Aviation Safety and Information Technology (ICCASIT)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          22
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          22
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": null,
+    "issue": null,
+    "page": "405-411",
+    "article-number": null,
+    "publisher": "IEEE",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/iccasit66611.2025.11348781"
+  },
+  {
+    "DOI": "10.31449/inf.v49i32.9216",
+    "title": [
+      "Face Recognition under Mask Occlusion via Multi-Scale PCAnet and Progressive GAN-based Face Restoration"
+    ],
+    "author": [
+      {
+        "given": "Nan",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Fangqin",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Informatica"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ]
+    },
+    "published-print": null,
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ]
+    },
+    "volume": "49",
+    "issue": "32",
+    "page": null,
+    "article-number": null,
+    "publisher": "Slovenian Association Informatika",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.31449/inf.v49i32.9216"
+  },
+  {
+    "DOI": "10.1007/978-3-319-24574-4_28",
+    "title": [
+      "U-Net: Convolutional Networks for Biomedical Image Segmentation"
+    ],
+    "author": [
+      {
+        "given": "Olaf",
+        "family": "Ronneberger",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Philipp",
+        "family": "Fischer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Brox",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Lecture Notes in Computer Science",
+      "Medical Image Computing and Computer-Assisted Intervention – MICCAI 2015"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2015,
+          11,
+          18
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "234-241",
+    "article-number": null,
+    "publisher": "Springer International Publishing",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-3-319-24574-4_28"
+  },
+  {
+    "DOI": "10.1109/tip.2003.819861",
+    "title": [
+      "Image quality assessment: from error visibility to structural similarity"
+    ],
+    "author": [
+      {
+        "family": "Zhou Wang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Center for Neural Sci., New York Univ., NY, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.C.",
+        "family": "Bovik",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "H.R.",
+        "family": "Sheikh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E.P.",
+        "family": "Simoncelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          4
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2004,
+          4
+        ]
+      ]
+    },
+    "published-online": null,
+    "volume": "13",
+    "issue": "4",
+    "page": "600-612",
+    "article-number": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1109/tip.2003.819861"
+  }
+]

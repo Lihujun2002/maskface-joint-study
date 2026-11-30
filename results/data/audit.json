@@ -1,0 +1,24 @@
+{
+  "status": "lfw_detected_and_aligned_not_real_mixed_training",
+  "candidate_sha256": "b51d8d720fce572019f4aed0c52a71444a0567359f91c805718ae2400ac0261b",
+  "manifest_sha256": "cde39bfa101c7eb92eb0220826f6880adf06497ae6878c5c478e5ec4630eb8ff",
+  "detector": "facenet-pytorch MTCNN, probability>=0.9, exactly one face",
+  "candidates": 5074,
+  "images": {
+    "train": 3358,
+    "test": 492,
+    "validation": 332
+  },
+  "identities": {
+    "train": 764,
+    "validation": 96,
+    "test": 151
+  },
+  "detection_failures": 697,
+  "other_exclusions": 195,
+  "duplicate_conflicts": 0,
+  "model_scores_computed": false,
+  "bbox_definition": "floor(left,top), ceil(right,bottom), clipped to EXIF-corrected source image",
+  "real_training_ready": false,
+  "seconds": 264.950432099984
+}
